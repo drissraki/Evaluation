@@ -130,3 +130,9 @@ Le programme de test (`Main.java`) démontre les fonctionnalités suivantes :
 ## 👥 Auteur
 
 Projet créé pour l'évaluation du module Architecture Microservices, Conception, Déploiement et Orchestration.
+
+
+
+https://github.com/user-attachments/assets/2d1e56bf-44ab-4d3d-9ce2-0782d69e8a7e
+
+
