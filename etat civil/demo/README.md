@@ -217,5 +217,10 @@ Chaque entité possède un service dédié qui implémente `IDao<T>` et ajoute d
 Projet développé dans le cadre de l'évaluation MIAGE - Gestion de l'État Civil
 
 ## 📄 Licence
-
 Ce projet est à usage éducatif.
+
+https://github.com/user-attachments/assets/e73072a4-e89a-483b-9f94-0c1dea0b4902
+
+
+
+
