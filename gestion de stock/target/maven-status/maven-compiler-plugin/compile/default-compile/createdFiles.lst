@@ -1,0 +1,13 @@
+beans\Employe.class
+beans\EmployeTache.class
+beans\Tache.class
+test\Main.class
+dao\TacheServiceImpl.class
+dao\EmployeService.class
+dao\EmployeServiceImpl.class
+util\HibernateUtil.class
+dao\IDao.class
+dao\ProjetService.class
+dao\TacheService.class
+beans\Projet.class
+dao\ProjetServiceImpl.class
